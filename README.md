@@ -4,6 +4,13 @@ Una web app gratuita (PWA) que reúne en una sola pantalla lo que pasa hoy en Gi
 
 **Web:** <https://neotic82.github.io/gijon-hoy/>
 
+<p align="center">
+  <img src="docs/capturas/hoy.png" alt="Portada: avisos de movilidad que afectan a tus líneas de bus" width="190">
+  <img src="docs/capturas/tiempo.png" alt="Tiempo: ahora y próximas 24 horas" width="190">
+  <img src="docs/capturas/agenda.png" alt="Agenda de actos de hoy" width="190">
+  <img src="docs/capturas/mapa.jpg" alt="Mapa con playas, monumentos, museos y alojamientos" width="190">
+</p>
+
 ## Qué ofrece
 
 - **Hoy:** resumen del día con tiempo, mareas, actos y avisos.
@@ -12,6 +19,17 @@ Una web app gratuita (PWA) que reúne en una sola pantalla lo que pasa hoy en Gi
 - **Mapa:** playas, monumentos, parques, museos, alojamientos, bibliotecas, restaurantes y sidrerías… sobre OpenStreetMap.
 - **Agua:** calidad del agua del grifo y de las playas.
 - Funciona **sin conexión** con los últimos datos guardados y se puede **instalar** en el móvil como una app.
+
+<p align="center">
+  <img src="docs/capturas/escritorio-hoy.png" alt="Gijón hoy en el ordenador" width="720">
+</p>
+
+<details>
+<summary>Más capturas</summary>
+<p align="center">
+  <img src="docs/capturas/agua.png" alt="Calidad del agua del grifo" width="260">
+</p>
+</details>
 
 ## Fuentes de datos
 
@@ -36,6 +54,7 @@ sw.js                 Service worker: caché sin conexión
 scripts/build-pages.mjs  Genera las páginas estáticas para buscadores
 test/                 Pruebas de js/data.js
 vendor/               Leaflet y la fuente Plus Jakarta Sans
+docs/capturas/        Capturas para este README (no se publican en la web)
 ```
 
 ## Desarrollo

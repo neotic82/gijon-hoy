@@ -573,7 +573,7 @@ function prepareOutput() {
   }
   rmSync(OUT, { recursive: true, force: true });
   mkdirSync(OUT, { recursive: true });
-  const skip = new Set(['scripts', 'test', 'node_modules', 'package.json', 'package-lock.json', 'README.md', basename(OUT)]);
+  const skip = new Set(['scripts', 'test', 'node_modules', 'package.json', 'package-lock.json', 'README.md', 'docs', basename(OUT)]);
   for (const entry of readdirSync(ROOT)) {
     if (entry.startsWith('.') || skip.has(entry)) continue;
     cpSync(join(ROOT, entry), join(OUT, entry), { recursive: true });
